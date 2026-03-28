@@ -1,0 +1,1172 @@
+2018-11-22 08:06:42,392 - ebanking -INFO - URL is opened
+2018-11-22 08:06:42,718 - ebanking -INFO - Entered username
+2018-11-22 08:06:42,945 - ebanking -INFO - Entered password
+2018-11-22 08:06:44,340 - ebanking -INFO - Login test passed
+2018-11-23 06:59:39,910 - ebanking -INFO - URL is opened
+2018-11-23 06:59:40,159 - ebanking -INFO - Entered username
+2018-11-23 06:59:40,342 - ebanking -INFO - Entered password
+2018-11-23 06:59:42,544 - ebanking -INFO - Login test passed
+2018-11-23 07:10:35,432 - ebanking -INFO - URL is opened
+2018-11-23 07:10:35,755 - ebanking -INFO - Entered username
+2018-11-23 07:10:35,968 - ebanking -INFO - Entered password
+2018-11-23 07:10:37,326 - ebanking -INFO - Login test passed
+2018-11-23 07:13:11,746 - ebanking -INFO - URL is opened
+2018-11-23 07:13:17,047 - ebanking -INFO - Entered username
+2018-11-23 07:13:18,666 - ebanking -INFO - Entered password
+2018-11-23 07:13:20,989 - ebanking -INFO - Login test passed
+2018-11-23 07:14:14,479 - ebanking -INFO - URL is opened
+2018-11-23 07:14:14,978 - ebanking -INFO - Entered username
+2018-11-23 07:14:15,207 - ebanking -INFO - Entered password
+2018-11-23 07:14:18,038 - ebanking -INFO - Login test passed
+2018-11-23 07:30:16,264 - ebanking -INFO - URL is opened
+2018-11-23 07:30:16,696 - ebanking -INFO - Entered username
+2018-11-23 07:30:16,925 - ebanking -INFO - Entered password
+2018-11-23 07:30:18,507 - ebanking -INFO - Login test passed
+2018-11-24 06:39:12,523 - ebanking -INFO - URL is opened
+2018-11-24 06:39:12,827 - ebanking -INFO - Entered username
+2018-11-24 06:39:12,971 - ebanking -INFO - Entered password
+2018-11-24 07:23:31,087 - ebanking -INFO - user name provided
+2018-11-24 07:23:31,338 - ebanking -INFO - password provided
+2018-11-24 07:23:35,883 - ebanking -INFO - Login passed
+2018-11-24 07:23:41,171 - ebanking -INFO - user name provided
+2018-11-24 07:23:41,940 - ebanking -INFO - password provided
+2018-11-24 07:23:46,801 - ebanking -INFO - user name provided
+2018-11-24 07:23:47,182 - ebanking -INFO - password provided
+2018-11-24 07:23:51,933 - ebanking -INFO - user name provided
+2018-11-24 07:23:52,219 - ebanking -INFO - password provided
+2018-11-24 07:23:56,749 - ebanking -INFO - Login passed
+2018-11-24 07:24:02,347 - ebanking -INFO - user name provided
+2018-11-24 07:24:02,560 - ebanking -INFO - password provided
+2018-11-24 07:54:34,201 - ebanking -INFO - User name is provided
+2018-11-24 07:54:34,418 - ebanking -INFO - Passsword is provided
+2018-11-24 07:54:39,590 - ebanking -INFO - providing customer details....
+2018-11-24 07:54:48,653 - ebanking -INFO - validation started....
+2018-11-24 07:54:48,730 - ebanking -INFO - test case passed....
+2018-11-24 07:56:49,183 - ebanking -INFO - URL is opened
+2018-11-24 07:56:49,436 - ebanking -INFO - Entered username
+2018-11-24 07:56:49,618 - ebanking -INFO - Entered password
+2018-11-24 07:57:00,690 - ebanking -INFO - user name provided
+2018-11-24 07:57:00,836 - ebanking -INFO - password provided
+2018-11-24 07:57:05,351 - ebanking -INFO - Login passed
+2018-11-24 07:57:12,654 - ebanking -INFO - user name provided
+2018-11-24 07:57:12,863 - ebanking -INFO - password provided
+2018-11-24 07:57:19,331 - ebanking -INFO - user name provided
+2018-11-24 07:57:19,521 - ebanking -INFO - password provided
+2018-11-24 07:57:25,056 - ebanking -INFO - user name provided
+2018-11-24 07:57:25,176 - ebanking -INFO - password provided
+2018-11-24 07:57:29,487 - ebanking -INFO - Login passed
+2018-11-24 07:57:36,479 - ebanking -INFO - user name provided
+2018-11-24 07:57:36,615 - ebanking -INFO - password provided
+2018-11-24 07:57:48,990 - ebanking -INFO - User name is provided
+2018-11-24 07:57:49,140 - ebanking -INFO - Passsword is provided
+2018-11-24 07:57:54,290 - ebanking -INFO - providing customer details....
+2018-11-24 07:58:03,372 - ebanking -INFO - validation started....
+2018-11-24 07:58:03,393 - ebanking -INFO - test case passed....
+2018-11-24 08:00:42,420 - ebanking -INFO - user name provided
+2018-11-24 08:00:42,689 - ebanking -INFO - password provided
+2018-11-24 08:00:48,510 - ebanking -INFO - user name provided
+2018-11-24 08:00:48,822 - ebanking -INFO - password provided
+2018-11-24 08:00:54,700 - ebanking -INFO - user name provided
+2018-11-24 08:00:55,015 - ebanking -INFO - password provided
+2018-11-24 08:01:06,498 - ebanking -INFO - URL is opened
+2018-11-24 08:01:06,690 - ebanking -INFO - Entered username
+2018-11-24 08:01:06,863 - ebanking -INFO - Entered password
+2018-11-24 08:01:08,353 - ebanking -INFO - Login test passed
+2018-11-27 06:46:57,598 - ebanking -INFO - URL is opened
+2018-11-27 06:46:57,912 - ebanking -INFO - Entered username
+2018-11-27 06:46:58,082 - ebanking -INFO - Entered password
+2018-11-27 06:46:59,490 - ebanking -INFO - Login test passed
+2018-11-27 06:47:06,753 - ebanking -INFO - User name is provided
+2018-11-27 06:47:06,945 - ebanking -INFO - Passsword is provided
+2018-11-27 06:47:12,518 - ebanking -INFO - providing customer details....
+2018-11-27 06:47:22,094 - ebanking -INFO - validation started....
+2018-11-27 06:47:22,128 - ebanking -INFO - test case passed....
+2018-11-27 07:07:41,422 - ebanking -INFO - URL is opened
+2018-11-27 07:07:41,799 - ebanking -INFO - Entered username
+2018-11-27 07:07:42,010 - ebanking -INFO - Entered password
+2018-11-27 07:07:44,072 - ebanking -INFO - Login test passed
+2018-11-27 07:07:51,443 - ebanking -INFO - User name is provided
+2018-11-27 07:07:51,664 - ebanking -INFO - Passsword is provided
+2018-11-27 07:07:57,563 - ebanking -INFO - providing customer details....
+2018-11-27 07:08:06,501 - ebanking -INFO - validation started....
+2018-11-27 07:09:27,107 - ebanking -INFO - URL is opened
+2018-11-27 07:09:27,361 - ebanking -INFO - Entered username
+2018-11-27 07:09:27,590 - ebanking -INFO - Entered password
+2018-11-27 07:09:29,131 - ebanking -INFO - Login test passed
+2018-11-27 07:09:37,089 - ebanking -INFO - User name is provided
+2018-11-27 07:09:37,251 - ebanking -INFO - Passsword is provided
+2018-11-27 07:09:43,571 - ebanking -INFO - providing customer details....
+2018-11-27 07:09:56,913 - ebanking -INFO - validation started....
+2018-11-27 07:09:56,947 - ebanking -INFO - test case passed....
+2018-11-27 07:13:55,575 - ebanking -INFO - URL is opened
+2018-11-27 07:13:55,850 - ebanking -INFO - Entered username
+2018-11-27 07:13:56,057 - ebanking -INFO - Entered password
+2018-11-27 07:13:57,451 - ebanking -INFO - Login test passed
+2018-11-27 07:14:04,781 - ebanking -INFO - User name is provided
+2018-11-27 07:14:04,918 - ebanking -INFO - Passsword is provided
+2018-11-27 07:14:10,040 - ebanking -INFO - providing customer details....
+2018-11-27 07:14:21,394 - ebanking -INFO - validation started....
+2018-11-27 07:14:21,430 - ebanking -INFO - test case passed....
+2018-11-27 07:42:32,801 - ebanking -INFO - URL is opened
+2018-11-27 07:42:33,008 - ebanking -INFO - Entered username
+2018-11-27 07:42:33,130 - ebanking -INFO - Entered password
+2018-11-27 07:42:36,278 - ebanking -INFO - Login test passed
+2018-11-27 07:42:43,914 - ebanking -INFO - User name is provided
+2018-11-27 07:42:44,046 - ebanking -INFO - Passsword is provided
+2018-11-27 07:42:49,371 - ebanking -INFO - providing customer details....
+2018-11-27 07:43:02,036 - ebanking -INFO - validation started....
+2018-11-27 07:43:02,081 - ebanking -INFO - test case passed....
+2018-11-27 07:55:25,354 - ebanking -INFO - URL is opened
+2018-11-27 07:55:26,413 - ebanking -INFO - Entered username
+2018-11-27 07:55:26,604 - ebanking -INFO - Entered password
+2018-11-27 07:55:27,991 - ebanking -INFO - Login test passed
+2018-11-27 07:55:37,183 - ebanking -INFO - User name is provided
+2018-11-27 07:55:37,365 - ebanking -INFO - Passsword is provided
+2018-11-27 07:55:42,851 - ebanking -INFO - providing customer details....
+2018-11-27 07:55:58,716 - ebanking -INFO - validation started....
+2018-11-27 07:55:58,749 - ebanking -INFO - test case passed....
+2026-02-07 12:50:40,863 - ebanking -INFO - URL is opened
+2026-02-07 12:51:53,517 - ebanking -INFO - URL is opened
+2026-02-07 12:51:53,895 - ebanking -INFO - Entered username
+2026-02-07 12:51:54,036 - ebanking -INFO - Entered password
+2026-02-07 12:53:04,762 - ebanking -INFO - URL is opened
+2026-02-07 12:53:04,976 - ebanking -INFO - Entered username
+2026-02-07 12:53:05,098 - ebanking -INFO - Entered password
+2026-02-07 12:58:52,159 - ebanking -INFO - URL is opened
+2026-02-07 12:58:52,423 - ebanking -INFO - Entered username
+2026-02-07 12:58:52,571 - ebanking -INFO - Entered password
+2026-02-07 12:59:38,574 - ebanking -INFO - URL is opened
+2026-02-07 12:59:38,849 - ebanking -INFO - Entered username
+2026-02-07 12:59:38,982 - ebanking -INFO - Entered password
+2026-02-07 13:00:40,794 - ebanking -INFO - URL is opened
+2026-02-07 13:00:41,014 - ebanking -INFO - Entered username
+2026-02-07 13:00:41,175 - ebanking -INFO - Entered password
+2026-02-07 13:00:42,225 - ebanking -INFO - Login test passed
+2026-02-07 13:02:55,597 - ebanking -INFO - URL is opened
+2026-02-07 13:02:55,880 - ebanking -INFO - Entered username
+2026-02-07 13:02:56,043 - ebanking -INFO - Entered password
+2026-02-07 13:02:57,882 - ebanking -INFO - Login test passed
+2026-02-07 13:03:38,726 - ebanking -INFO - URL is opened
+2026-02-07 13:03:38,965 - ebanking -INFO - Entered username
+2026-02-07 13:03:39,115 - ebanking -INFO - Entered password
+2026-02-07 13:03:40,460 - ebanking -INFO - Login test passed
+2026-02-07 13:06:44,448 - ebanking -INFO - URL is opened
+2026-02-07 13:06:44,741 - ebanking -INFO - Entered username
+2026-02-07 13:06:44,911 - ebanking -INFO - Entered password
+2026-02-07 13:06:46,465 - ebanking -INFO - Login test passed
+2026-02-07 13:07:45,634 - ebanking -INFO - URL is opened
+2026-02-07 13:07:45,852 - ebanking -INFO - Entered username
+2026-02-07 13:07:45,997 - ebanking -INFO - Entered password
+2026-02-07 13:07:46,913 - ebanking -INFO - Login test passed
+2026-02-07 13:07:53,033 - ebanking -INFO - User name is provided
+2026-02-07 13:07:53,171 - ebanking -INFO - Passsword is provided
+2026-02-07 13:07:57,987 - ebanking -INFO - providing customer details....
+2026-02-07 13:09:03,654 - ebanking -INFO - URL is opened
+2026-02-07 13:09:03,869 - ebanking -INFO - Entered username
+2026-02-07 13:09:03,993 - ebanking -INFO - Entered password
+2026-02-07 13:09:05,145 - ebanking -INFO - Login test passed
+2026-02-07 13:10:04,789 - ebanking -INFO - URL is opened
+2026-02-07 13:10:06,489 - ebanking -INFO - Entered username
+2026-02-07 13:10:06,637 - ebanking -INFO - Entered password
+2026-02-07 13:10:07,687 - ebanking -INFO - Login test passed
+2026-02-07 13:10:13,798 - ebanking -INFO - User name is provided
+2026-02-07 13:10:13,967 - ebanking -INFO - Passsword is provided
+2026-02-07 13:10:17,665 - ebanking -INFO - providing customer details....
+2026-02-07 13:12:06,451 - ebanking -INFO - URL is opened
+2026-02-07 13:12:06,660 - ebanking -INFO - Entered username
+2026-02-07 13:12:06,796 - ebanking -INFO - Entered password
+2026-02-07 13:12:07,834 - ebanking -INFO - Login test passed
+2026-02-07 13:12:14,073 - ebanking -INFO - User name is provided
+2026-02-07 13:12:14,224 - ebanking -INFO - Passsword is provided
+2026-02-07 13:12:19,745 - ebanking -INFO - providing customer details....
+2026-02-07 13:18:57,919 - ebanking -INFO - URL is opened
+2026-02-07 13:18:58,118 - ebanking -INFO - Entered username
+2026-02-07 13:18:58,273 - ebanking -INFO - Entered password
+2026-02-07 13:18:59,891 - ebanking -INFO - Login test passed
+2026-02-07 13:19:07,054 - ebanking -INFO - User name is provided
+2026-02-07 13:19:07,203 - ebanking -INFO - Passsword is provided
+2026-02-07 13:23:31,375 - ebanking -INFO - URL is opened
+2026-02-07 13:23:31,580 - ebanking -INFO - Entered username
+2026-02-07 13:23:31,752 - ebanking -INFO - Entered password
+2026-02-07 13:23:32,987 - ebanking -INFO - Login test passed
+2026-02-07 13:23:39,206 - ebanking -INFO - User name is provided
+2026-02-07 13:23:39,352 - ebanking -INFO - Passsword is provided
+2026-02-07 13:23:44,609 - ebanking -INFO - providing customer details....
+2026-02-07 13:25:22,505 - ebanking -INFO - User name is provided
+2026-02-07 13:25:22,655 - ebanking -INFO - Passsword is provided
+2026-02-07 13:25:27,817 - ebanking -INFO - providing customer details....
+2026-02-07 13:27:47,580 - ebanking -INFO - URL is opened
+2026-02-07 13:27:47,768 - ebanking -INFO - Entered username
+2026-02-07 13:27:47,927 - ebanking -INFO - Entered password
+2026-02-07 13:27:49,102 - ebanking -INFO - Login test passed
+2026-02-07 13:27:55,584 - ebanking -INFO - User name is provided
+2026-02-07 13:27:55,728 - ebanking -INFO - Passsword is provided
+2026-02-07 13:28:00,617 - ebanking -INFO - providing customer details....
+2026-02-07 14:10:08,715 - ebanking -INFO - URL is opened
+2026-02-07 14:10:08,910 - ebanking -INFO - Entered username
+2026-02-07 14:10:09,148 - ebanking -INFO - Entered password
+2026-02-07 14:10:11,804 - ebanking -INFO - Login test passed
+2026-02-07 14:10:18,740 - ebanking -INFO - User name is provided
+2026-02-07 14:10:18,907 - ebanking -INFO - Passsword is provided
+2026-02-07 14:10:24,963 - ebanking -INFO - providing customer details....
+2026-02-07 14:12:15,929 - ebanking -INFO - URL is opened
+2026-02-07 14:12:16,163 - ebanking -INFO - Entered username
+2026-02-07 14:12:16,355 - ebanking -INFO - Entered password
+2026-02-07 14:13:38,706 - ebanking -INFO - URL is opened
+2026-02-07 14:13:38,909 - ebanking -INFO - Entered username
+2026-02-07 14:13:39,061 - ebanking -INFO - Entered password
+2026-02-07 14:13:40,605 - ebanking -INFO - Login test passed
+2026-02-07 14:13:47,112 - ebanking -INFO - User name is provided
+2026-02-07 14:13:47,244 - ebanking -INFO - Passsword is provided
+2026-02-07 14:15:48,132 - ebanking -INFO - URL is opened
+2026-02-07 14:15:48,349 - ebanking -INFO - Entered username
+2026-02-07 14:15:48,569 - ebanking -INFO - Entered password
+2026-02-07 14:15:48,581 - ebanking -INFO - URL is opened
+2026-02-07 14:15:50,398 - ebanking -INFO - Login test passed
+2026-02-07 14:16:44,329 - ebanking -INFO - URL is opened
+2026-02-07 14:16:44,538 - ebanking -INFO - Entered username
+2026-02-07 14:16:44,671 - ebanking -INFO - Entered password
+2026-02-07 14:16:46,721 - ebanking -INFO - Login test passed
+2026-02-07 14:18:54,773 - ebanking -INFO - URL is opened
+2026-02-07 14:18:55,023 - ebanking -INFO - Entered username
+2026-02-07 14:18:55,185 - ebanking -INFO - Entered password
+2026-02-07 14:18:56,336 - ebanking -INFO - Login test passed
+2026-02-07 14:30:41,442 - ebanking -INFO - URL is opened
+2026-02-07 14:30:41,691 - ebanking -INFO - Entered username
+2026-02-07 14:30:41,830 - ebanking -INFO - Entered password
+2026-02-07 14:30:42,795 - ebanking -INFO - Login test passed
+2026-02-07 14:31:14,336 - ebanking -INFO - URL is opened
+2026-02-07 14:31:14,582 - ebanking -INFO - Entered username
+2026-02-07 14:31:14,744 - ebanking -INFO - Entered password
+2026-02-07 14:44:47,954 - ebanking -INFO - URL is opened
+2026-02-07 15:00:53,170 - ebanking -INFO - URL is opened
+2026-02-07 15:00:53,376 - ebanking -INFO - Entered username
+2026-02-07 15:00:53,537 - ebanking -INFO - Entered password
+2026-02-07 15:00:54,571 - ebanking -INFO - Login test passed
+2026-02-07 15:12:13,256 - ebanking -INFO - URL is opened
+2026-02-07 15:12:13,666 - ebanking -INFO - Entered username
+2026-02-07 15:12:13,799 - ebanking -INFO - Entered password
+2026-02-07 15:12:14,800 - ebanking -INFO - Login test passed
+2026-02-07 15:13:09,602 - ebanking -INFO - URL is opened
+2026-02-07 15:13:09,788 - ebanking -INFO - Entered username
+2026-02-07 15:13:09,925 - ebanking -INFO - Entered password
+2026-02-07 15:13:11,767 - ebanking -INFO - Login test passed
+2026-02-07 15:13:47,160 - ebanking -INFO - URL is opened
+2026-02-07 15:13:47,384 - ebanking -INFO - Entered username
+2026-02-07 15:13:47,547 - ebanking -INFO - Entered password
+2026-02-07 15:13:48,600 - ebanking -INFO - Login test passed
+2026-02-07 15:14:51,963 - ebanking -INFO - URL is opened
+2026-02-07 15:14:59,698 - ebanking -INFO - URL is opened
+2026-02-07 15:14:59,892 - ebanking -INFO - Entered username
+2026-02-07 15:15:00,050 - ebanking -INFO - Entered password
+2026-02-07 15:15:02,330 - ebanking -INFO - Login test passed
+2026-02-07 15:16:31,508 - ebanking -INFO - URL is opened
+2026-02-07 15:16:31,718 - ebanking -INFO - Entered username
+2026-02-07 15:16:31,858 - ebanking -INFO - Entered password
+2026-02-07 15:16:33,003 - ebanking -INFO - Login test passed
+2026-02-07 15:16:45,707 - ebanking -INFO - URL is opened
+2026-02-07 15:16:45,874 - ebanking -INFO - Entered username
+2026-02-07 15:16:46,045 - ebanking -INFO - Entered password
+2026-02-07 15:16:48,707 - ebanking -INFO - Login test passed
+2026-02-07 15:17:32,104 - ebanking -INFO - URL is opened
+2026-02-07 15:17:32,357 - ebanking -INFO - Entered username
+2026-02-07 15:17:32,673 - ebanking -INFO - Entered password
+2026-02-07 15:17:33,961 - ebanking -INFO - URL is opened
+2026-02-07 15:17:35,216 - ebanking -INFO - Login test passed
+2026-02-07 15:18:41,285 - ebanking -INFO - URL is opened
+2026-02-07 15:18:41,285 - ebanking -INFO - URL is opened
+2026-02-07 15:18:41,482 - ebanking -INFO - Entered username
+2026-02-07 15:18:41,561 - ebanking -INFO - Entered username
+2026-02-07 15:18:41,696 - ebanking -INFO - Entered password
+2026-02-07 15:18:41,744 - ebanking -INFO - Entered password
+2026-02-07 15:19:44,507 - ebanking -INFO - URL is opened
+2026-02-07 15:19:44,759 - ebanking -INFO - Entered username
+2026-02-07 15:19:44,902 - ebanking -INFO - Entered password
+2026-02-07 15:19:46,146 - ebanking -INFO - Login test passed
+2026-02-07 15:20:16,341 - ebanking -INFO - URL is opened
+2026-02-07 15:20:18,034 - ebanking -INFO - URL is opened
+2026-02-07 15:20:54,149 - ebanking -INFO - URL is opened
+2026-02-07 15:20:54,381 - ebanking -INFO - Entered username
+2026-02-07 15:20:54,616 - ebanking -INFO - Entered password
+2026-02-07 15:20:56,238 - ebanking -INFO - Login test passed
+2026-02-07 15:20:57,723 - ebanking -INFO - URL is opened
+2026-02-07 15:20:57,880 - ebanking -INFO - Entered username
+2026-02-07 15:20:58,027 - ebanking -INFO - Entered password
+2026-02-07 15:20:59,239 - ebanking -INFO - Login test passed
+2026-02-07 21:50:38,709 - ebanking -INFO - URL is opened
+2026-02-07 21:50:39,038 - ebanking -INFO - Entered username
+2026-02-07 21:50:39,213 - ebanking -INFO - Entered password
+2026-02-07 21:50:40,248 - ebanking -INFO - Login test passed
+2026-02-07 21:50:43,754 - ebanking -INFO - URL is opened
+2026-02-07 21:50:44,010 - ebanking -INFO - Entered username
+2026-02-07 21:50:44,172 - ebanking -INFO - Entered password
+2026-02-07 21:50:46,304 - ebanking -INFO - Login test passed
+2026-02-07 22:01:45,667 - ebanking -INFO - URL is opened
+2026-02-07 22:01:45,951 - ebanking -INFO - Entered username
+2026-02-07 22:01:46,131 - ebanking -INFO - Entered password
+2026-02-07 22:01:47,335 - ebanking -INFO - Login test passed
+2026-02-07 22:01:47,791 - ebanking -INFO - URL is opened
+2026-02-07 22:01:47,984 - ebanking -INFO - Entered username
+2026-02-07 22:01:48,144 - ebanking -INFO - Entered password
+2026-02-07 22:01:49,745 - ebanking -INFO - Login test passed
+2026-02-07 22:08:15,098 - ebanking -INFO - URL is opened
+2026-02-07 22:08:15,375 - ebanking -INFO - Entered username
+2026-02-07 22:08:15,830 - ebanking -INFO - Entered password
+2026-02-07 22:08:17,030 - ebanking -INFO - Login test passed
+2026-02-07 22:08:18,445 - ebanking -INFO - URL is opened
+2026-02-07 22:08:18,626 - ebanking -INFO - Entered username
+2026-02-07 22:08:18,876 - ebanking -INFO - Entered password
+2026-02-07 22:08:21,293 - ebanking -INFO - Login test passed
+2026-02-07 22:08:53,965 - ebanking -INFO - URL is opened
+2026-02-07 22:08:54,192 - ebanking -INFO - Entered username
+2026-02-07 22:08:54,404 - ebanking -INFO - Entered password
+2026-02-07 22:08:55,109 - ebanking -INFO - URL is opened
+2026-02-07 22:08:55,313 - ebanking -INFO - Entered username
+2026-02-07 22:08:55,602 - ebanking -INFO - Login test passed
+2026-02-07 22:08:55,680 - ebanking -INFO - Entered password
+2026-02-07 22:08:57,793 - ebanking -INFO - Login test passed
+2026-02-07 22:13:12,465 - ebanking -INFO - URL is opened
+2026-02-07 22:13:12,674 - ebanking -INFO - Entered username
+2026-02-07 22:13:12,817 - ebanking -INFO - Entered password
+2026-02-07 22:13:16,361 - ebanking -INFO - Login test passed
+2026-02-07 22:13:18,054 - ebanking -INFO - URL is opened
+2026-02-07 22:13:18,208 - ebanking -INFO - Entered username
+2026-02-07 22:13:18,328 - ebanking -INFO - Entered password
+2026-02-07 22:13:19,818 - ebanking -INFO - Login test passed
+2026-02-07 23:28:01,105 - ebanking -INFO - URL is opened
+2026-02-07 23:28:01,270 - ebanking -INFO - Entered username
+2026-02-07 23:28:01,358 - ebanking -INFO - Entered password
+2026-02-07 23:28:02,638 - ebanking -INFO - Login test passed
+2026-02-07 23:29:02,854 - ebanking -INFO - URL is opened
+2026-02-07 23:29:03,022 - ebanking -INFO - Entered username
+2026-02-07 23:29:03,108 - ebanking -INFO - Entered password
+2026-02-07 23:29:04,166 - ebanking -INFO - Login test passed
+2026-02-07 23:35:16,613 - ebanking -INFO - URL is opened
+2026-02-07 23:35:16,935 - ebanking -INFO - Entered username
+2026-02-07 23:35:17,078 - ebanking -INFO - Entered password
+2026-02-07 23:35:18,455 - ebanking -INFO - Login test passed
+2026-02-07 23:52:24,238 - ebanking -INFO - URL is opened
+2026-02-07 23:52:24,414 - ebanking -INFO - Entered username
+2026-02-07 23:52:24,529 - ebanking -INFO - Entered password
+2026-02-07 23:52:25,976 - ebanking -INFO - Login test passed
+2026-02-07 23:56:44,485 - ebanking -INFO - URL is opened
+2026-02-07 23:56:44,644 - ebanking -INFO - Entered username
+2026-02-07 23:56:44,721 - ebanking -INFO - Entered password
+2026-02-07 23:56:45,679 - ebanking -INFO - Login test passed
+2026-02-07 23:58:42,360 - ebanking -INFO - URL is opened
+2026-02-07 23:58:42,511 - ebanking -INFO - Entered username
+2026-02-07 23:58:42,599 - ebanking -INFO - Entered password
+2026-02-07 23:58:45,043 - ebanking -INFO - Login test passed
+2026-02-08 00:01:22,271 - ebanking -INFO - URL is opened
+2026-02-08 00:01:22,421 - ebanking -INFO - Entered username
+2026-02-08 00:01:22,504 - ebanking -INFO - Entered password
+2026-02-08 00:01:23,353 - ebanking -INFO - Login test passed
+2026-02-08 00:02:44,848 - ebanking -INFO - URL is opened
+2026-02-08 00:02:45,001 - ebanking -INFO - Entered username
+2026-02-08 00:02:45,076 - ebanking -INFO - Entered password
+2026-02-08 00:02:47,316 - ebanking -INFO - Login test passed
+2026-02-08 14:31:33,669 - ebanking -INFO - URL is opened
+2026-02-08 14:31:37,365 - ebanking -INFO - Entered username
+2026-02-08 14:31:37,567 - ebanking -INFO - Entered password
+2026-02-08 14:31:39,385 - ebanking -INFO - Login test passed
+2026-02-08 14:33:14,633 - ebanking -INFO - URL is opened
+2026-02-08 14:33:14,900 - ebanking -INFO - Entered username
+2026-02-08 14:33:15,032 - ebanking -INFO - Entered password
+2026-02-08 14:33:22,140 - ebanking -INFO - Login test passed
+2026-02-08 18:57:37,300 - ebanking -INFO - URL is opened
+2026-02-08 19:13:05,084 - ebanking -INFO - URL is opened
+2026-02-08 19:14:38,841 - ebanking -INFO - URL is opened
+2026-02-08 19:17:53,743 - ebanking -INFO - URL is opened
+2026-02-08 19:27:36,538 - ebanking -INFO - URL is opened
+2026-02-08 19:32:29,193 - ebanking -INFO - URL is opened
+2026-02-08 19:33:37,940 - ebanking -INFO - URL is opened
+2026-02-08 19:38:34,506 - ebanking -INFO - URL is opened
+2026-02-08 19:39:06,735 - ebanking -INFO - URL is opened
+2026-02-08 19:44:16,474 - ebanking -INFO - URL is opened
+2026-02-08 19:48:31,913 - ebanking -INFO - URL is opened
+2026-02-08 19:51:22,056 - ebanking -INFO - URL is opened
+2026-02-08 19:52:24,400 - ebanking -INFO - URL is opened
+2026-02-08 20:01:07,744 - ebanking -INFO - URL is opened
+2026-02-08 20:01:55,527 - ebanking -INFO - URL is opened
+2026-02-08 20:04:07,235 - ebanking -INFO - URL is opened
+2026-02-08 20:08:01,244 - ebanking -INFO - URL is opened
+2026-02-08 23:08:19,858 - ebanking -INFO - URL is opened
+2026-02-08 23:12:42,729 - ebanking -INFO - URL is opened
+2026-02-10 23:54:45,553 - ebanking -INFO - URL is opened
+2026-02-11 00:01:46,504 - ebanking -INFO - URL is opened
+2026-02-11 00:05:10,103 - ebanking -INFO - URL is opened
+2026-02-11 00:10:10,799 - ebanking -INFO - URL is opened
+2026-02-11 00:15:58,256 - ebanking -INFO - URL is opened
+2026-02-11 13:13:56,450 - ebanking -INFO - URL is opened
+2026-02-12 14:58:37,569 - ebanking -INFO - Clicked on register link
+2026-02-12 14:58:37,706 - ebanking -INFO - Clicked on Male link
+2026-02-12 14:58:37,970 - ebanking -INFO - First Name Enetered
+2026-02-12 14:58:38,066 - ebanking -INFO - Last Name Enetered
+2026-02-12 14:58:38,168 - ebanking -INFO - Email Enetered
+2026-02-12 14:58:38,290 - ebanking -INFO - password entered Enetered
+2026-02-12 14:59:06,287 - ebanking -INFO - Clicked on register link
+2026-02-12 14:59:06,435 - ebanking -INFO - Clicked on Male link
+2026-02-12 14:59:06,570 - ebanking -INFO - First Name Enetered
+2026-02-12 14:59:06,883 - ebanking -INFO - Last Name Enetered
+2026-02-12 14:59:06,991 - ebanking -INFO - Email Enetered
+2026-02-12 14:59:07,097 - ebanking -INFO - password entered Enetered
+2026-02-12 15:00:16,058 - ebanking -INFO - Clicked on register link
+2026-02-12 15:00:16,192 - ebanking -INFO - Clicked on Male link
+2026-02-12 15:00:16,321 - ebanking -INFO - First Name Enetered
+2026-02-12 15:00:16,492 - ebanking -INFO - Last Name Enetered
+2026-02-12 15:00:16,773 - ebanking -INFO - Email Enetered
+2026-02-12 15:00:16,875 - ebanking -INFO - password entered Enetered
+2026-02-12 15:05:54,515 - ebanking -INFO - Clicked on register link
+2026-02-12 15:10:24,885 - ebanking -INFO - Clicked on register link
+2026-02-12 15:11:11,392 - ebanking -INFO - Clicked on register link
+2026-02-12 15:12:00,010 - ebanking -INFO - Clicked on register link
+2026-02-12 15:12:00,307 - ebanking -INFO - Clicked on Male link
+2026-02-12 15:12:00,405 - ebanking -INFO - First Name Enetered
+2026-02-12 15:12:00,505 - ebanking -INFO - Last Name Enetered
+2026-02-12 15:12:00,621 - ebanking -INFO - Email Enetered
+2026-02-12 15:12:00,722 - ebanking -INFO - password entered Enetered
+2026-02-12 15:17:54,873 - ebanking -INFO - Clicked on register link
+2026-02-12 15:17:55,170 - ebanking -INFO - Clicked on Male link
+2026-02-12 15:17:55,272 - ebanking -INFO - First Name Enetered
+2026-02-12 15:17:55,366 - ebanking -INFO - Last Name Enetered
+2026-02-12 15:17:55,467 - ebanking -INFO - Email Enetered
+2026-02-12 15:17:55,590 - ebanking -INFO - password entered Enetered
+2026-02-12 15:18:43,135 - ebanking -INFO - Clicked on register link
+2026-02-12 15:21:12,690 - ebanking -INFO - Clicked on register link
+2026-02-12 15:21:12,954 - ebanking -INFO - Clicked on Male link
+2026-02-12 15:21:13,212 - ebanking -INFO - First Name Enetered
+2026-02-12 15:21:13,302 - ebanking -INFO - Last Name Enetered
+2026-02-12 15:21:13,401 - ebanking -INFO - Email Enetered
+2026-02-12 15:21:13,508 - ebanking -INFO - password entered Enetered
+2026-02-12 15:22:25,106 - ebanking -INFO - Clicked on register link
+2026-02-12 15:26:06,947 - ebanking -INFO - Clicked on register link
+2026-02-12 15:26:07,087 - ebanking -INFO - Clicked on Male link
+2026-02-12 15:26:07,382 - ebanking -INFO - First Name Enetered
+2026-02-12 15:26:07,480 - ebanking -INFO - Last Name Enetered
+2026-02-12 15:26:07,601 - ebanking -INFO - Email Enetered
+2026-02-12 15:26:07,737 - ebanking -INFO - password entered Enetered
+2026-02-12 15:26:52,456 - ebanking -INFO - Clicked on register link
+2026-02-12 15:26:52,724 - ebanking -INFO - Clicked on Male link
+2026-02-12 15:26:52,834 - ebanking -INFO - First Name Enetered
+2026-02-12 15:26:52,946 - ebanking -INFO - Last Name Enetered
+2026-02-12 15:26:53,061 - ebanking -INFO - Email Enetered
+2026-02-12 15:26:53,166 - ebanking -INFO - password entered Enetered
+2026-02-12 15:41:41,005 - ebanking -INFO - Clicked on register link
+2026-02-12 16:43:33,123 - ebanking -INFO - Clicked on register link
+2026-02-12 16:43:33,308 - ebanking -INFO - Clicked on Male link
+2026-02-12 16:43:33,454 - ebanking -INFO - First Name Enetered
+2026-02-12 16:43:33,574 - ebanking -INFO - Last Name Enetered
+2026-02-12 16:43:33,689 - ebanking -INFO - Email Enetered
+2026-02-12 16:43:33,799 - ebanking -INFO - password entered Enetered
+2026-02-12 16:44:35,820 - ebanking -INFO - Clicked on register link
+2026-02-12 16:44:35,940 - ebanking -INFO - Clicked on Male link
+2026-02-12 16:44:36,059 - ebanking -INFO - First Name Enetered
+2026-02-12 16:44:36,158 - ebanking -INFO - Last Name Enetered
+2026-02-12 16:44:36,254 - ebanking -INFO - Email Enetered
+2026-02-12 16:44:36,400 - ebanking -INFO - password entered Enetered
+2026-02-12 16:45:08,273 - ebanking -INFO - Clicked on register link
+2026-02-12 16:45:08,430 - ebanking -INFO - Clicked on Male link
+2026-02-12 16:45:08,559 - ebanking -INFO - First Name Enetered
+2026-02-12 16:45:08,663 - ebanking -INFO - Last Name Enetered
+2026-02-12 16:45:08,771 - ebanking -INFO - Email Enetered
+2026-02-12 16:45:08,891 - ebanking -INFO - password entered Enetered
+2026-02-12 16:46:03,993 - ebanking -INFO - Clicked on register link
+2026-02-12 16:46:04,127 - ebanking -INFO - Clicked on Male link
+2026-02-12 16:46:04,237 - ebanking -INFO - First Name Enetered
+2026-02-12 16:46:04,353 - ebanking -INFO - Last Name Enetered
+2026-02-12 16:46:04,468 - ebanking -INFO - Email Enetered
+2026-02-12 16:46:04,572 - ebanking -INFO - password entered Enetered
+2026-02-12 16:53:16,567 - ebanking -INFO - Clicked on register link
+2026-02-12 16:53:16,705 - ebanking -INFO - Clicked on Male link
+2026-02-12 16:53:16,833 - ebanking -INFO - First Name Enetered
+2026-02-12 16:53:16,955 - ebanking -INFO - Last Name Enetered
+2026-02-12 16:53:17,055 - ebanking -INFO - Email Enetered
+2026-02-12 16:53:17,151 - ebanking -INFO - password entered Enetered
+2026-02-12 16:53:17,246 - ebanking -INFO - confirm password entered 
+2026-02-12 16:55:49,999 - ebanking -INFO - Clicked on register link
+2026-02-12 16:55:50,120 - ebanking -INFO - Clicked on Male link
+2026-02-12 16:55:50,229 - ebanking -INFO - First Name Enetered
+2026-02-12 16:55:50,335 - ebanking -INFO - Last Name Enetered
+2026-02-12 16:55:50,437 - ebanking -INFO - Email Enetered
+2026-02-12 16:55:50,536 - ebanking -INFO - password entered Enetered
+2026-02-12 16:55:50,642 - ebanking -INFO - confirm password entered 
+2026-02-12 16:55:50,856 - ebanking -INFO - Submit button clicked
+2026-02-12 17:06:01,060 - ebanking -INFO - Clicked on register link
+2026-02-12 17:06:01,173 - ebanking -INFO - Clicked on Male link
+2026-02-12 17:06:01,280 - ebanking -INFO - First Name Enetered
+2026-02-12 17:06:01,395 - ebanking -INFO - Last Name Enetered
+2026-02-12 17:06:01,500 - ebanking -INFO - Email Enetered
+2026-02-12 17:06:01,609 - ebanking -INFO - password entered Enetered
+2026-02-12 17:06:01,708 - ebanking -INFO - confirm password entered 
+2026-02-12 17:06:01,868 - ebanking -INFO - Submit button clicked
+2026-02-12 17:17:53,204 - ebanking -INFO - Clicked on register link
+2026-02-12 17:17:53,315 - ebanking -INFO - Clicked on Male link
+2026-02-12 17:17:53,435 - ebanking -INFO - First Name Enetered
+2026-02-12 17:17:53,540 - ebanking -INFO - Last Name Enetered
+2026-02-12 17:17:53,657 - ebanking -INFO - Email Enetered
+2026-02-12 17:17:53,750 - ebanking -INFO - password entered Enetered
+2026-02-12 17:17:53,847 - ebanking -INFO - confirm password entered 
+2026-02-12 17:17:54,111 - ebanking -INFO - Submit button clicked
+2026-02-12 17:18:11,908 - ebanking -INFO - Clicked on register link
+2026-02-12 17:18:12,032 - ebanking -INFO - Clicked on Male link
+2026-02-12 17:18:12,146 - ebanking -INFO - First Name Enetered
+2026-02-12 17:18:12,273 - ebanking -INFO - Last Name Enetered
+2026-02-12 17:18:12,434 - ebanking -INFO - Email Enetered
+2026-02-12 17:18:12,608 - ebanking -INFO - password entered Enetered
+2026-02-12 17:18:12,748 - ebanking -INFO - confirm password entered 
+2026-02-12 17:18:13,053 - ebanking -INFO - Submit button clicked
+2026-02-12 17:18:29,507 - ebanking -INFO - Clicked on register link
+2026-02-12 17:18:29,680 - ebanking -INFO - Clicked on Male link
+2026-02-12 17:18:29,793 - ebanking -INFO - First Name Enetered
+2026-02-12 17:18:29,892 - ebanking -INFO - Last Name Enetered
+2026-02-12 17:18:30,009 - ebanking -INFO - Email Enetered
+2026-02-12 17:18:30,111 - ebanking -INFO - password entered Enetered
+2026-02-12 17:18:30,212 - ebanking -INFO - confirm password entered 
+2026-02-12 17:18:30,441 - ebanking -INFO - Submit button clicked
+2026-02-12 17:21:21,259 - ebanking -INFO - Clicked on register link
+2026-02-12 17:21:21,381 - ebanking -INFO - Clicked on Male link
+2026-02-12 17:21:21,499 - ebanking -INFO - First Name Enetered
+2026-02-12 17:21:21,605 - ebanking -INFO - Last Name Enetered
+2026-02-12 17:21:21,717 - ebanking -INFO - Email Enetered
+2026-02-12 17:21:21,818 - ebanking -INFO - password entered Enetered
+2026-02-12 17:21:21,914 - ebanking -INFO - confirm password entered 
+2026-02-12 17:21:22,145 - ebanking -INFO - Submit button clicked
+2026-02-12 19:38:59,958 - ebanking -INFO - Clicked on register link
+2026-02-12 19:39:00,182 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:39:00,292 - ebanking -INFO - First Name Enetered
+2026-02-12 19:39:00,411 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:39:00,545 - ebanking -INFO - Email Enetered
+2026-02-12 19:39:00,652 - ebanking -INFO - password entered Enetered
+2026-02-12 19:39:00,762 - ebanking -INFO - confirm password entered 
+2026-02-12 19:39:01,172 - ebanking -INFO - Submit button clicked
+2026-02-12 19:39:01,725 - ebanking -INFO - User logout
+2026-02-12 19:40:38,505 - ebanking -INFO - Clicked on register link
+2026-02-12 19:40:38,630 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:40:38,737 - ebanking -INFO - First Name Enetered
+2026-02-12 19:40:38,839 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:40:38,953 - ebanking -INFO - Email Enetered
+2026-02-12 19:40:39,055 - ebanking -INFO - password entered Enetered
+2026-02-12 19:40:39,154 - ebanking -INFO - confirm password entered 
+2026-02-12 19:40:39,429 - ebanking -INFO - Submit button clicked
+2026-02-12 19:40:39,613 - ebanking -INFO - Registraion Succcesful
+2026-02-12 19:40:39,899 - ebanking -INFO - User logout
+2026-02-12 19:40:39,911 - ebanking -INFO - Logout successful
+2026-02-12 19:41:46,152 - ebanking -INFO - Clicked on register link
+2026-02-12 19:41:46,288 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:41:46,401 - ebanking -INFO - First Name Enetered
+2026-02-12 19:41:46,507 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:41:46,632 - ebanking -INFO - Email Enetered
+2026-02-12 19:41:46,751 - ebanking -INFO - password entered Enetered
+2026-02-12 19:41:46,866 - ebanking -INFO - confirm password entered 
+2026-02-12 19:41:47,136 - ebanking -INFO - Submit button clicked
+2026-02-12 19:41:47,343 - ebanking -INFO - Registraion Succcesful
+2026-02-12 19:41:47,764 - ebanking -INFO - User logout
+2026-02-12 19:41:47,777 - ebanking -INFO - Logout successful
+2026-02-12 19:42:19,805 - ebanking -INFO - Clicked on register link
+2026-02-12 19:42:19,997 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:42:20,285 - ebanking -INFO - First Name Enetered
+2026-02-12 19:42:20,397 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:42:20,520 - ebanking -INFO - Email Enetered
+2026-02-12 19:42:20,625 - ebanking -INFO - password entered Enetered
+2026-02-12 19:42:20,738 - ebanking -INFO - confirm password entered 
+2026-02-12 19:42:21,489 - ebanking -INFO - Submit button clicked
+2026-02-12 19:42:21,624 - ebanking -INFO - Registraion Succcesful
+2026-02-12 19:42:22,038 - ebanking -INFO - User logout
+2026-02-12 19:42:22,050 - ebanking -INFO - Logout successful
+2026-02-12 19:43:46,713 - ebanking -INFO - Clicked on register link
+2026-02-12 19:43:46,819 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:43:46,927 - ebanking -INFO - First Name Enetered
+2026-02-12 19:43:47,034 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:43:47,161 - ebanking -INFO - Email Enetered
+2026-02-12 19:43:47,269 - ebanking -INFO - password entered Enetered
+2026-02-12 19:43:47,381 - ebanking -INFO - confirm password entered 
+2026-02-12 19:43:48,180 - ebanking -INFO - Submit button clicked
+2026-02-12 19:43:48,265 - ebanking -INFO - Registraion Succcesful
+2026-02-12 19:43:48,670 - ebanking -INFO - User logout
+2026-02-12 19:43:48,681 - ebanking -INFO - Logout successful
+2026-02-12 19:56:37,177 - ebanking -INFO - Clicked on register link
+2026-02-12 19:56:37,453 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:56:37,585 - ebanking -INFO - First Name Enetered
+2026-02-12 19:56:37,725 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:56:37,864 - ebanking -INFO - Email Enetered
+2026-02-12 19:56:37,968 - ebanking -INFO - password entered Enetered
+2026-02-12 19:56:38,088 - ebanking -INFO - confirm password entered 
+2026-02-12 19:56:38,437 - ebanking -INFO - Submit button clicked
+2026-02-12 19:56:38,614 - ebanking -INFO - Registraion Succcesful
+2026-02-12 19:56:38,902 - ebanking -INFO - User logout
+2026-02-12 19:56:38,911 - ebanking -INFO - Logout successful
+2026-02-12 19:57:28,324 - ebanking -INFO - Clicked on register link
+2026-02-12 19:57:28,460 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:57:28,561 - ebanking -INFO - First Name Enetered
+2026-02-12 19:57:28,672 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:57:28,809 - ebanking -INFO - Email Enetered
+2026-02-12 19:57:28,946 - ebanking -INFO - password entered Enetered
+2026-02-12 19:57:29,047 - ebanking -INFO - confirm password entered 
+2026-02-12 19:57:29,457 - ebanking -INFO - Submit button clicked
+2026-02-12 19:57:29,649 - ebanking -INFO - Registraion Succcesful
+2026-02-12 19:57:29,962 - ebanking -INFO - User logout
+2026-02-12 19:57:29,978 - ebanking -INFO - Logout successful
+2026-02-12 19:57:30,011 - ebanking -INFO - Logout successful
+2026-02-12 19:58:08,723 - ebanking -INFO - Clicked on register link
+2026-02-12 19:58:08,843 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:58:08,956 - ebanking -INFO - First Name Enetered
+2026-02-12 19:58:09,063 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:58:09,186 - ebanking -INFO - Email Enetered
+2026-02-12 19:58:09,296 - ebanking -INFO - password entered Enetered
+2026-02-12 19:58:09,396 - ebanking -INFO - confirm password entered 
+2026-02-12 19:58:09,818 - ebanking -INFO - Submit button clicked
+2026-02-12 19:58:10,001 - ebanking -INFO - Registraion Succcesful
+2026-02-12 19:58:10,373 - ebanking -INFO - User logout
+2026-02-12 19:58:10,389 - ebanking -INFO - Logout successful
+2026-02-12 19:59:22,684 - ebanking -INFO - Clicked on register link
+2026-02-12 19:59:22,816 - ebanking -INFO - Clicked on Male link
+2026-02-12 19:59:22,929 - ebanking -INFO - First Name Enetered
+2026-02-12 19:59:23,035 - ebanking -INFO - Last Name Enetered
+2026-02-12 19:59:23,154 - ebanking -INFO - Email Enetered
+2026-02-12 19:59:23,262 - ebanking -INFO - password entered Enetered
+2026-02-12 19:59:23,374 - ebanking -INFO - confirm password entered 
+2026-02-12 19:59:23,906 - ebanking -INFO - Submit button clicked
+2026-02-12 19:59:23,988 - ebanking -INFO - Registraion Succcesful
+2026-02-12 19:59:24,308 - ebanking -INFO - User logout
+2026-02-12 19:59:24,319 - ebanking -INFO - Logout successful
+2026-02-12 20:02:09,815 - ebanking -INFO - Clicked on register link
+2026-02-12 20:02:09,936 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:02:10,039 - ebanking -INFO - First Name Enetered
+2026-02-12 20:02:10,144 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:02:10,259 - ebanking -INFO - Email Enetered
+2026-02-12 20:02:10,364 - ebanking -INFO - password entered Enetered
+2026-02-12 20:02:10,464 - ebanking -INFO - confirm password entered 
+2026-02-12 20:02:10,967 - ebanking -INFO - Submit button clicked
+2026-02-12 20:02:11,054 - ebanking -INFO - Registraion Succcesful
+2026-02-12 20:02:11,387 - ebanking -INFO - User logout
+2026-02-12 20:32:10,517 - ebanking -INFO - Clicked on register link
+2026-02-12 20:32:10,630 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:32:10,738 - ebanking -INFO - First Name Enetered
+2026-02-12 20:32:10,835 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:32:10,953 - ebanking -INFO - Email Enetered
+2026-02-12 20:32:11,056 - ebanking -INFO - password entered Enetered
+2026-02-12 20:32:11,157 - ebanking -INFO - confirm password entered 
+2026-02-12 20:32:11,610 - ebanking -INFO - Submit button clicked
+2026-02-12 20:34:14,622 - ebanking -INFO - Clicked on register link
+2026-02-12 20:34:14,835 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:34:14,948 - ebanking -INFO - First Name Enetered
+2026-02-12 20:34:15,075 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:34:15,219 - ebanking -INFO - Email Enetered
+2026-02-12 20:34:15,340 - ebanking -INFO - password entered Enetered
+2026-02-12 20:34:15,460 - ebanking -INFO - confirm password entered 
+2026-02-12 20:34:16,065 - ebanking -INFO - Submit button clicked
+2026-02-12 20:34:16,243 - ebanking -INFO - Registarion Successful
+2026-02-12 20:37:18,482 - ebanking -INFO - Clicked on register link
+2026-02-12 20:37:18,625 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:37:18,740 - ebanking -INFO - First Name Enetered
+2026-02-12 20:37:18,842 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:37:18,968 - ebanking -INFO - Email Enetered
+2026-02-12 20:37:19,073 - ebanking -INFO - password entered Enetered
+2026-02-12 20:37:19,189 - ebanking -INFO - confirm password entered 
+2026-02-12 20:37:19,742 - ebanking -INFO - Submit button clicked
+2026-02-12 20:37:19,828 - ebanking -INFO - Registarion Successful
+2026-02-12 20:38:25,496 - ebanking -INFO - Clicked on register link
+2026-02-12 20:38:25,634 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:38:25,780 - ebanking -INFO - First Name Enetered
+2026-02-12 20:38:25,879 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:38:25,987 - ebanking -INFO - Email Enetered
+2026-02-12 20:38:26,081 - ebanking -INFO - password entered Enetered
+2026-02-12 20:38:26,172 - ebanking -INFO - confirm password entered 
+2026-02-12 20:38:26,280 - ebanking -INFO - Submit button clicked
+2026-02-12 20:38:26,783 - ebanking -INFO - Registarion Successful
+2026-02-12 20:39:10,596 - ebanking -INFO - Clicked on register link
+2026-02-12 20:39:10,745 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:39:10,865 - ebanking -INFO - First Name Enetered
+2026-02-12 20:39:10,978 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:39:11,121 - ebanking -INFO - Email Enetered
+2026-02-12 20:39:11,252 - ebanking -INFO - password entered Enetered
+2026-02-12 20:39:11,381 - ebanking -INFO - confirm password entered 
+2026-02-12 20:39:11,795 - ebanking -INFO - Submit button clicked
+2026-02-12 20:39:11,983 - ebanking -INFO - Registarion Successful-Test Passed
+2026-02-12 20:42:25,264 - ebanking -INFO - Clicked on register link
+2026-02-12 20:42:25,444 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:42:25,580 - ebanking -INFO - First Name Enetered
+2026-02-12 20:42:25,686 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:42:25,819 - ebanking -INFO - Email Enetered
+2026-02-12 20:42:25,930 - ebanking -INFO - password entered Enetered
+2026-02-12 20:42:26,041 - ebanking -INFO - confirm password entered 
+2026-02-12 20:42:26,647 - ebanking -INFO - Submit button clicked
+2026-02-12 20:42:26,772 - ebanking -INFO - Registarion Successful-Test Passed
+2026-02-12 20:50:57,146 - ebanking -INFO - Clicked on register link
+2026-02-12 20:50:57,297 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:50:57,402 - ebanking -INFO - First Name Enetered
+2026-02-12 20:50:57,498 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:50:57,624 - ebanking -INFO - Email Enetered
+2026-02-12 20:50:57,730 - ebanking -INFO - password entered Enetered
+2026-02-12 20:50:57,832 - ebanking -INFO - confirm password entered 
+2026-02-12 20:50:57,930 - ebanking -INFO - Submit button clicked
+2026-02-12 20:59:42,250 - ebanking -INFO - Clicked on register link
+2026-02-12 20:59:42,383 - ebanking -INFO - Clicked on Male link
+2026-02-12 20:59:42,503 - ebanking -INFO - First Name Enetered
+2026-02-12 20:59:42,614 - ebanking -INFO - Last Name Enetered
+2026-02-12 20:59:42,728 - ebanking -INFO - Email Enetered
+2026-02-12 20:59:42,830 - ebanking -INFO - password entered Enetered
+2026-02-12 20:59:42,938 - ebanking -INFO - confirm password entered 
+2026-02-12 20:59:43,028 - ebanking -INFO - Submit button clicked
+2026-02-12 21:02:30,075 - ebanking -INFO - Clicked on register link
+2026-02-12 21:02:30,191 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:02:30,300 - ebanking -INFO - First Name Enetered
+2026-02-12 21:02:30,397 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:02:30,511 - ebanking -INFO - Email Enetered
+2026-02-12 21:02:30,616 - ebanking -INFO - password entered Enetered
+2026-02-12 21:02:30,714 - ebanking -INFO - confirm password entered 
+2026-02-12 21:02:31,219 - ebanking -INFO - Submit button clicked
+2026-02-12 21:02:31,302 - ebanking -INFO - Test Passed-Registarion Successful-
+2026-02-12 21:04:20,358 - ebanking -INFO - Clicked on register link
+2026-02-12 21:04:20,494 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:04:20,612 - ebanking -INFO - First Name Enetered
+2026-02-12 21:04:20,715 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:04:20,840 - ebanking -INFO - Email Enetered
+2026-02-12 21:04:20,949 - ebanking -INFO - password entered Enetered
+2026-02-12 21:04:21,052 - ebanking -INFO - confirm password entered 
+2026-02-12 21:04:21,579 - ebanking -INFO - Submit button clicked
+2026-02-12 21:04:21,663 - ebanking -INFO - Test Passed-Registarion Successful-
+2026-02-12 21:05:02,857 - ebanking -INFO - Clicked on register link
+2026-02-12 21:05:02,985 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:05:03,084 - ebanking -INFO - First Name Enetered
+2026-02-12 21:05:03,185 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:05:03,306 - ebanking -INFO - Email Enetered
+2026-02-12 21:05:03,422 - ebanking -INFO - password entered Enetered
+2026-02-12 21:05:03,529 - ebanking -INFO - confirm password entered 
+2026-02-12 21:05:04,074 - ebanking -INFO - Submit button clicked
+2026-02-12 21:05:04,166 - ebanking -INFO - Test case failed-Registration not successful
+2026-02-12 21:13:27,160 - ebanking -INFO - Clicked on register link
+2026-02-12 21:13:27,275 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:13:27,389 - ebanking -INFO - First Name Enetered
+2026-02-12 21:13:27,489 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:13:27,606 - ebanking -INFO - Email Enetered
+2026-02-12 21:13:27,710 - ebanking -INFO - password entered Enetered
+2026-02-12 21:13:27,807 - ebanking -INFO - confirm password entered 
+2026-02-12 21:13:28,615 - ebanking -INFO - Submit button clicked
+2026-02-12 21:13:28,707 - ebanking -INFO - Test case failed-Registration not successful
+2026-02-12 21:16:08,428 - ebanking -INFO - Clicked on register link
+2026-02-12 21:16:08,548 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:16:08,667 - ebanking -INFO - First Name Enetered
+2026-02-12 21:16:08,778 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:16:08,905 - ebanking -INFO - Email Enetered
+2026-02-12 21:16:09,015 - ebanking -INFO - password entered Enetered
+2026-02-12 21:16:09,123 - ebanking -INFO - confirm password entered 
+2026-02-12 21:16:09,621 - ebanking -INFO - Submit button clicked
+2026-02-12 21:16:09,805 - ebanking -INFO - Test case failed-Registration not successful
+2026-02-12 21:31:03,789 - ebanking -INFO - Clicked on register link
+2026-02-12 21:31:03,919 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:31:04,025 - ebanking -INFO - First Name Enetered
+2026-02-12 21:31:04,139 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:31:04,255 - ebanking -INFO - Email Enetered
+2026-02-12 21:31:04,364 - ebanking -INFO - password entered Enetered
+2026-02-12 21:31:04,495 - ebanking -INFO - confirm password entered 
+2026-02-12 21:31:04,918 - ebanking -INFO - Submit button clicked
+2026-02-12 21:31:05,151 - ebanking -INFO - Test case failed-Registration not successful
+2026-02-12 21:31:05,527 - ebanking -INFO - Clicked on Logout
+2026-02-12 21:31:05,540 - ebanking -INFO - Logout successful- Home page Displayed
+2026-02-12 21:40:08,916 - ebanking -INFO - Clicked on register link
+2026-02-12 21:40:09,063 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:40:09,162 - ebanking -INFO - First Name Enetered
+2026-02-12 21:40:09,263 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:40:09,391 - ebanking -INFO - Email Enetered
+2026-02-12 21:40:09,503 - ebanking -INFO - password entered Enetered
+2026-02-12 21:40:09,601 - ebanking -INFO - confirm password entered 
+2026-02-12 21:40:10,082 - ebanking -INFO - Submit button clicked
+2026-02-12 21:40:10,178 - ebanking -INFO - Test case failed-Registration not successful
+2026-02-12 21:40:10,475 - ebanking -INFO - Clicked on Logout
+2026-02-12 21:40:10,489 - ebanking -INFO - Logout successful- Home page Displayed
+2026-02-12 21:46:04,474 - ebanking -INFO - Clicked on register link
+2026-02-12 21:46:04,604 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:46:04,711 - ebanking -INFO - First Name Enetered
+2026-02-12 21:46:04,808 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:46:04,926 - ebanking -INFO - Email Enetered
+2026-02-12 21:46:05,037 - ebanking -INFO - password entered Enetered
+2026-02-12 21:46:05,135 - ebanking -INFO - confirm password entered 
+2026-02-12 21:46:05,482 - ebanking -INFO - Submit button clicked
+2026-02-12 21:46:05,680 - ebanking -INFO - Test case failed-Registration not successful
+2026-02-12 21:46:05,972 - ebanking -INFO - Clicked on Logout
+2026-02-12 21:46:05,987 - ebanking -INFO - Logout successful- Home page Displayed
+2026-02-12 21:54:12,994 - ebanking -INFO - Clicked on register link
+2026-02-12 21:54:13,110 - ebanking -INFO - Clicked on Male link
+2026-02-12 21:54:13,216 - ebanking -INFO - First Name Enetered
+2026-02-12 21:54:13,319 - ebanking -INFO - Last Name Enetered
+2026-02-12 21:54:13,447 - ebanking -INFO - Email Enetered
+2026-02-12 21:54:13,553 - ebanking -INFO - password entered Enetered
+2026-02-12 21:54:13,659 - ebanking -INFO - confirm password entered 
+2026-02-12 21:54:14,249 - ebanking -INFO - Submit button clicked
+2026-02-12 21:54:14,335 - ebanking -INFO - Test Passed-Registarion Successful-
+2026-02-12 21:54:14,335 - ebanking -INFO - Registration validation completed
+2026-02-12 21:54:14,630 - ebanking -INFO - Clicked on Logout
+2026-02-12 21:54:14,649 - ebanking -INFO - Logout successful- Home page Displayed
+2026-02-12 22:45:13,236 - ebanking -INFO - Clicked on register link
+2026-02-12 22:45:13,387 - ebanking -INFO - Clicked on Male link
+2026-02-12 22:45:13,535 - ebanking -INFO - First Name Enetered
+2026-02-12 22:45:13,673 - ebanking -INFO - Last Name Enetered
+2026-02-12 22:45:13,816 - ebanking -INFO - Email Enetered
+2026-02-12 22:45:13,956 - ebanking -INFO - password entered Enetered
+2026-02-12 22:45:14,085 - ebanking -INFO - confirm password entered 
+2026-02-12 22:45:14,602 - ebanking -INFO - Submit button clicked
+2026-02-12 22:45:14,818 - ebanking -INFO - Actual Text Your registration completed
+2026-02-12 22:49:09,046 - ebanking -INFO - Clicked on register link
+2026-02-12 22:49:09,247 - ebanking -INFO - Clicked on Male link
+2026-02-12 22:49:09,385 - ebanking -INFO - First Name Enetered
+2026-02-12 22:49:09,523 - ebanking -INFO - Last Name Enetered
+2026-02-12 22:49:09,676 - ebanking -INFO - Email Enetered
+2026-02-12 22:49:09,823 - ebanking -INFO - password entered Enetered
+2026-02-12 22:49:09,963 - ebanking -INFO - confirm password entered 
+2026-02-12 22:49:10,398 - ebanking -INFO - Submit button clicked
+2026-02-12 22:49:10,613 - ebanking -INFO - Actual Text Your registration completed
+2026-02-12 22:53:42,429 - ebanking -INFO - Clicked on register link
+2026-02-12 22:53:42,630 - ebanking -INFO - Clicked on Male link
+2026-02-12 22:53:42,971 - ebanking -INFO - First Name Enetered
+2026-02-12 22:53:43,088 - ebanking -INFO - Last Name Enetered
+2026-02-12 22:53:43,230 - ebanking -INFO - Email Enetered
+2026-02-12 22:53:43,350 - ebanking -INFO - password entered Enetered
+2026-02-12 22:53:43,453 - ebanking -INFO - confirm password entered 
+2026-02-12 22:53:44,017 - ebanking -INFO - Submit button clicked
+2026-02-12 22:53:44,124 - ebanking -INFO - Actual Text Your registration completed
+2026-02-12 22:58:10,680 - ebanking -INFO - Clicked on register link
+2026-02-12 22:58:10,840 - ebanking -INFO - Clicked on Male link
+2026-02-12 22:58:11,002 - ebanking -INFO - First Name Enetered
+2026-02-12 22:58:11,175 - ebanking -INFO - Last Name Enetered
+2026-02-12 22:58:11,336 - ebanking -INFO - Email Enetered
+2026-02-12 22:58:11,482 - ebanking -INFO - password entered Enetered
+2026-02-12 22:58:11,662 - ebanking -INFO - confirm password entered 
+2026-02-12 22:58:12,227 - ebanking -INFO - Submit button clicked
+2026-02-12 22:58:12,331 - ebanking -INFO - Successful message :Your registration completed
+2026-02-12 23:40:32,796 - ebanking -INFO - Clicked on register link
+2026-02-12 23:40:32,931 - ebanking -INFO - Clicked on Male link
+2026-02-12 23:40:33,047 - ebanking -INFO - First Name Enetered
+2026-02-12 23:40:33,183 - ebanking -INFO - Last Name Enetered
+2026-02-12 23:40:33,322 - ebanking -INFO - Email Enetered
+2026-02-12 23:40:33,460 - ebanking -INFO - password entered Enetered
+2026-02-12 23:40:33,613 - ebanking -INFO - confirm password entered 
+2026-02-12 23:40:34,067 - ebanking -INFO - Submit button clicked
+2026-02-12 23:40:34,268 - ebanking -INFO - Successful message :Your registration completed
+2026-02-12 23:45:16,088 - ebanking -INFO - Email entered
+2026-02-12 23:45:16,267 - ebanking -INFO - Password entered
+2026-02-12 23:45:16,602 - ebanking -INFO - login button clicked
+2026-02-12 23:45:16,619 - ebanking -INFO - login successfull
+2026-02-12 23:46:10,215 - ebanking -INFO - Email entered
+2026-02-12 23:46:10,338 - ebanking -INFO - Password entered
+2026-02-12 23:46:10,586 - ebanking -INFO - login button clicked
+2026-02-12 23:46:10,598 - ebanking -INFO - login successfull
+2026-02-12 23:53:18,936 - ebanking -INFO - login link clicked
+2026-02-12 23:53:19,136 - ebanking -INFO - Email entered
+2026-02-12 23:53:19,266 - ebanking -INFO - Password entered
+2026-02-12 23:53:19,540 - ebanking -INFO - login button clicked
+2026-02-12 23:53:19,555 - ebanking -INFO - Actual Title: Your store. Login
+2026-02-12 23:53:19,572 - ebanking -INFO - login successfull
+2026-02-12 23:58:58,472 - ebanking -INFO - login link clicked
+2026-02-12 23:58:58,628 - ebanking -INFO - Email entered
+2026-02-12 23:58:58,755 - ebanking -INFO - Password entered
+2026-02-12 23:58:59,024 - ebanking -INFO - login button clicked
+2026-02-12 23:58:59,039 - ebanking -INFO - Actual Title: Your store. Login
+2026-02-12 23:58:59,056 - ebanking -INFO - login successfull
+2026-02-13 00:10:58,535 - ebanking -INFO - login link clicked
+2026-02-13 00:10:58,691 - ebanking -INFO - Email entered
+2026-02-13 00:10:58,803 - ebanking -INFO - Password entered
+2026-02-13 00:10:59,112 - ebanking -INFO - login button clicked
+2026-02-13 00:10:59,128 - ebanking -INFO - Actual Title: Your store. Login
+2026-02-13 00:11:29,154 - ebanking -INFO - login successfull
+2026-02-13 00:11:54,073 - ebanking -INFO - login link clicked
+2026-02-13 00:11:54,245 - ebanking -INFO - Email entered
+2026-02-13 00:11:54,364 - ebanking -INFO - Password entered
+2026-02-13 00:11:54,661 - ebanking -INFO - login button clicked
+2026-02-13 00:12:24,688 - ebanking -INFO - login successfull
+2026-02-13 00:14:32,206 - ebanking -INFO - login link clicked
+2026-02-13 00:14:32,373 - ebanking -INFO - Email entered
+2026-02-13 00:14:32,495 - ebanking -INFO - Password entered
+2026-02-13 00:14:32,735 - ebanking -INFO - login button clicked
+2026-02-13 00:15:32,798 - ebanking -INFO - login successfull
+2026-02-13 00:19:35,320 - ebanking -INFO - login link clicked
+2026-02-13 00:19:35,492 - ebanking -INFO - Email entered
+2026-02-13 00:19:35,642 - ebanking -INFO - Password entered
+2026-02-13 00:19:35,899 - ebanking -INFO - login button clicked
+2026-02-13 00:19:49,909 - ebanking -INFO - login successfull
+2026-02-13 11:05:01,761 - ebanking -INFO - login link clicked
+2026-02-13 11:05:02,438 - ebanking -INFO - Email entered
+2026-02-13 11:05:02,582 - ebanking -INFO - Password entered
+2026-02-13 11:05:02,963 - ebanking -INFO - login button clicked
+2026-02-13 11:06:03,199 - ebanking -INFO - login successfull
+2026-02-13 11:15:03,028 - ebanking -INFO - login link clicked
+2026-02-13 11:15:03,233 - ebanking -INFO - Email entered
+2026-02-13 11:15:03,385 - ebanking -INFO - Password entered
+2026-02-13 11:15:03,832 - ebanking -INFO - login button clicked
+2026-02-13 11:15:19,625 - ebanking -INFO - login successfull
+2026-02-13 11:18:43,574 - ebanking -INFO - login link clicked
+2026-02-13 11:18:43,759 - ebanking -INFO - Email entered
+2026-02-13 11:18:43,899 - ebanking -INFO - Password entered
+2026-02-13 11:18:44,261 - ebanking -INFO - login button clicked
+2026-02-13 11:19:37,028 - ebanking -INFO - login successfull
+2026-02-13 11:28:09,284 - ebanking -INFO - login link clicked
+2026-02-13 11:28:09,449 - ebanking -INFO - Email entered
+2026-02-13 11:28:09,567 - ebanking -INFO - Password entered
+2026-02-13 11:28:09,846 - ebanking -INFO - login button clicked
+2026-02-13 11:28:38,799 - ebanking -INFO - login successfull
+2026-02-13 11:30:52,750 - ebanking -INFO - login link clicked
+2026-02-13 11:30:52,929 - ebanking -INFO - Email entered
+2026-02-13 11:30:53,041 - ebanking -INFO - Password entered
+2026-02-13 11:30:53,320 - ebanking -INFO - login button clicked
+2026-02-13 11:31:53,386 - ebanking -INFO - login successfull
+2026-02-13 11:34:10,631 - ebanking -INFO - login link clicked
+2026-02-13 11:34:10,862 - ebanking -INFO - Email entered
+2026-02-13 11:34:10,995 - ebanking -INFO - Password entered
+2026-02-13 11:34:11,294 - ebanking -INFO - login button clicked
+2026-02-13 11:34:36,371 - ebanking -INFO - login successfull
+2026-02-13 11:35:10,246 - ebanking -INFO - login link clicked
+2026-02-13 11:35:10,431 - ebanking -INFO - Email entered
+2026-02-13 11:35:10,575 - ebanking -INFO - Password entered
+2026-02-13 11:35:10,844 - ebanking -INFO - login button clicked
+2026-02-13 11:35:37,465 - ebanking -INFO - login successfull
+2026-02-13 11:41:47,027 - ebanking -INFO - login link clicked
+2026-02-13 11:41:47,524 - ebanking -INFO - Email entered
+2026-02-13 11:41:47,710 - ebanking -INFO - Password entered
+2026-02-13 11:41:48,368 - ebanking -INFO - login button clicked
+2026-02-13 11:41:48,474 - ebanking -INFO - login successfull
+2026-02-13 11:50:30,155 - ebanking -INFO - login link clicked
+2026-02-13 11:50:30,538 - ebanking -INFO - Email entered
+2026-02-13 11:50:30,655 - ebanking -INFO - Password entered
+2026-02-13 11:50:31,435 - ebanking -INFO - login button clicked
+2026-02-13 11:50:31,547 - ebanking -INFO - login successfull
+2026-02-13 11:56:11,826 - ebanking -INFO - login link clicked
+2026-02-13 11:56:11,981 - ebanking -INFO - Email entered
+2026-02-13 11:56:12,104 - ebanking -INFO - Password entered
+2026-02-13 11:56:12,564 - ebanking -INFO - login button clicked
+2026-02-13 11:56:12,885 - ebanking -INFO - login successfull
+2026-02-13 14:11:53,019 - ebanking -INFO - login link clicked
+2026-02-13 14:11:53,722 - ebanking -INFO - Email entered
+2026-02-13 14:11:53,850 - ebanking -INFO - Password entered
+2026-02-13 14:11:54,807 - ebanking -INFO - login button clicked
+2026-02-13 14:11:54,973 - ebanking -INFO - login successfull
+2026-02-13 15:25:12,257 - LoginPage -INFO - login link clicked
+2026-02-13 15:25:12,443 - LoginPage -INFO - Email entered:-sachinkanchan989@gmail.com
+2026-02-13 15:25:12,571 - LoginPage -INFO - Password entered::Live@123a
+2026-02-13 15:25:13,157 - LoginPage -INFO - login button clicked
+2026-02-13 15:25:13,284 - Noopcommerce -INFO - login successfull
+2026-02-13 15:31:08,757 - LoginPage -INFO - login link clicked
+2026-02-13 15:31:08,927 - LoginPage -INFO - Email entered:-sachinkanchan989@gmail.com
+2026-02-13 15:31:09,043 - LoginPage -INFO - Password entered::Live@123a
+2026-02-13 15:31:09,562 - LoginPage -INFO - login button clicked
+2026-02-13 15:31:09,683 - Noopcommerce -INFO - ======== TEST PASSED: loginWithValidaCredential ========
+2026-02-13 15:32:35,230 - LoginPage -INFO - login link clicked
+2026-02-13 15:32:35,635 - LoginPage -INFO - Email entered:-sachinkanchan989@gmail.com
+2026-02-13 15:32:35,771 - LoginPage -INFO - Password entered::Live@123
+2026-02-13 15:32:36,146 - LoginPage -INFO - login button clicked
+2026-02-13 15:33:36,570 - Noopcommerce -ERROR - ======== TEST FAILED: loginWithValidaCredential ========
+2026-02-13 15:35:18,095 - LoginPage -INFO - login link clicked
+2026-02-13 15:35:18,269 - LoginPage -INFO - Email entered=sachinkanchan989@gmail.com
+2026-02-13 15:35:18,413 - LoginPage -INFO - Password entered::Live@123
+2026-02-13 15:35:18,781 - LoginPage -INFO - login button clicked
+2026-02-13 15:36:19,385 - Noopcommerce -ERROR - ======== TEST FAILED: loginWithValidaCredential ========
+2026-02-13 15:41:37,212 - LoginPage -INFO - login link clicked
+2026-02-13 15:41:37,424 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 15:41:37,555 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 15:41:38,001 - LoginPage -INFO - login button clicked
+2026-02-13 15:41:38,241 - Noopcommerce -INFO - ======== TEST PASSED: loginWithValidaCredential ========
+2026-02-13 15:44:15,540 - Noopcommerce -INFO - ======== STARTING TEST  ========
+2026-02-13 15:44:16,303 - LoginPage -INFO - login link clicked
+2026-02-13 15:44:16,480 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 15:44:16,595 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 15:44:17,295 - LoginPage -INFO - login button clicked
+2026-02-13 15:44:17,298 - Noopcommerce -INFO - ======== Validation started   ========
+2026-02-13 15:44:17,423 - Noopcommerce -INFO - ======== TEST PASSED: loginWithValidaCredential ========
+2026-02-13 19:13:46,380 - LoginPage -INFO - login link clicked
+2026-02-13 19:13:46,571 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 19:13:46,721 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 19:13:48,207 - LoginPage -INFO - login button clicked
+2026-02-13 19:13:48,982 - Noopcommerce -INFO - ======== TEST PASSED: loginDDT ========
+2026-02-13 19:13:49,313 - LoginPage -INFO - login link clicked
+2026-02-13 19:13:49,458 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 19:13:49,691 - LoginPage -INFO - Password entered =Wrong@Password123
+2026-02-13 19:13:49,915 - LoginPage -INFO - login button clicked
+2026-02-13 19:14:50,018 - Noopcommerce -INFO - ======== TEST PASSED: loginDDT ========
+2026-02-13 19:14:50,434 - LoginPage -INFO - login link clicked
+2026-02-13 19:14:50,641 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 19:14:50,787 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 19:14:51,174 - LoginPage -INFO - login button clicked
+2026-02-13 19:15:51,245 - Noopcommerce -INFO - ======== TEST PASSED: loginDDT ========
+2026-02-13 19:15:51,613 - LoginPage -INFO - login link clicked
+2026-02-13 19:15:51,739 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 19:15:51,855 - LoginPage -INFO - Password entered =invalid@123a
+2026-02-13 19:15:52,148 - LoginPage -INFO - login button clicked
+2026-02-13 19:16:52,286 - Noopcommerce -INFO - ======== TEST PASSED: loginDDT ========
+2026-02-13 19:36:32,367 - LoginPage -INFO - login link clicked
+2026-02-13 19:36:32,551 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 19:36:32,695 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 19:36:33,337 - LoginPage -INFO - login button clicked
+2026-02-13 19:36:34,113 - Noopcommerce -INFO - ======== TEST PASSED: loginDDT ========
+2026-02-13 19:36:34,670 - LoginPage -INFO - login link clicked
+2026-02-13 19:36:34,824 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 19:36:35,105 - LoginPage -INFO - Password entered =Wrong@Password123
+2026-02-13 19:36:35,321 - LoginPage -INFO - login button clicked
+2026-02-13 19:37:35,421 - Noopcommerce -INFO - ======== TEST PASSED: loginDDT ========
+2026-02-13 19:37:35,858 - LoginPage -INFO - login link clicked
+2026-02-13 19:37:36,026 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 19:37:36,156 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 19:37:36,462 - LoginPage -INFO - login button clicked
+2026-02-13 19:38:23,041 - Noopcommerce -INFO - ======== TEST PASSED: loginDDT ========
+2026-02-13 19:46:59,071 - LoginPage -INFO - login link clicked
+2026-02-13 19:46:59,274 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 19:46:59,418 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 19:46:59,955 - LoginPage -INFO - login button clicked
+2026-02-13 19:47:00,792 - LoginPage -INFO - login link clicked
+2026-02-13 19:47:00,924 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 19:47:01,138 - LoginPage -INFO - Password entered =Wrong@Password123
+2026-02-13 19:47:01,252 - LoginPage -INFO - login button clicked
+2026-02-13 19:48:01,962 - LoginPage -INFO - login link clicked
+2026-02-13 19:48:02,132 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 19:48:02,255 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 19:48:02,838 - LoginPage -INFO - login button clicked
+2026-02-13 19:49:03,227 - LoginPage -INFO - login link clicked
+2026-02-13 19:49:03,362 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 19:49:03,475 - LoginPage -INFO - Password entered =invalid@123a
+2026-02-13 19:49:03,740 - LoginPage -INFO - login button clicked
+2026-02-13 20:04:50,492 - LoginPage -INFO - login link clicked
+2026-02-13 20:04:50,668 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 20:04:50,810 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 20:04:51,740 - LoginPage -INFO - login button clicked
+2026-02-13 20:04:52,732 - LoginPage -INFO - login link clicked
+2026-02-13 20:04:52,896 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 20:04:53,099 - LoginPage -INFO - Password entered =Wrong@Password123
+2026-02-13 20:04:53,461 - LoginPage -INFO - login button clicked
+2026-02-13 20:05:54,019 - LoginPage -INFO - login link clicked
+2026-02-13 20:05:54,208 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 20:05:54,347 - LoginPage -INFO - Password entered =Live@123a
+2026-02-13 20:05:54,758 - LoginPage -INFO - login button clicked
+2026-02-13 20:06:55,248 - LoginPage -INFO - login link clicked
+2026-02-13 20:06:55,404 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 20:06:55,600 - LoginPage -INFO - Password entered =invalid@123a
+2026-02-13 20:06:55,725 - LoginPage -INFO - login button clicked
+2026-02-13 20:31:04,501 - LoginPage -INFO - login link clicked
+2026-02-13 20:31:04,665 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 20:31:04,789 - LoginPage -INFO - Password entered
+2026-02-13 20:31:06,048 - LoginPage -INFO - login button clicked
+2026-02-13 20:31:07,435 - LoginPage -INFO - login link clicked
+2026-02-13 20:31:07,570 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 20:31:07,787 - LoginPage -INFO - Password entered
+2026-02-13 20:31:08,180 - LoginPage -INFO - login button clicked
+2026-02-13 20:32:08,726 - LoginPage -INFO - login link clicked
+2026-02-13 20:32:09,029 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 20:32:09,201 - LoginPage -INFO - Password entered
+2026-02-13 20:32:09,633 - LoginPage -INFO - login button clicked
+2026-02-13 20:33:10,562 - LoginPage -INFO - login link clicked
+2026-02-13 20:33:10,698 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 20:33:10,836 - LoginPage -INFO - Password entered
+2026-02-13 20:33:11,043 - LoginPage -INFO - login button clicked
+2026-02-13 20:36:58,644 - LoginPage -INFO - login link clicked
+2026-02-13 20:36:58,827 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 20:36:58,963 - LoginPage -INFO - Password entered
+2026-02-13 20:36:59,544 - LoginPage -INFO - login button clicked
+2026-02-13 20:37:01,140 - LoginPage -INFO - login link clicked
+2026-02-13 20:37:01,318 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 20:37:01,544 - LoginPage -INFO - Password entered
+2026-02-13 20:37:01,833 - LoginPage -INFO - login button clicked
+2026-02-13 20:38:02,314 - LoginPage -INFO - login link clicked
+2026-02-13 20:38:02,471 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 20:38:02,582 - LoginPage -INFO - Password entered
+2026-02-13 20:38:02,951 - LoginPage -INFO - login button clicked
+2026-02-13 20:39:03,412 - LoginPage -INFO - login link clicked
+2026-02-13 20:39:03,570 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 20:39:03,733 - LoginPage -INFO - Password entered
+2026-02-13 20:39:03,902 - LoginPage -INFO - login button clicked
+2026-02-13 21:00:16,967 - LoginPage -INFO - login link clicked
+2026-02-13 21:00:17,137 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 21:00:17,261 - LoginPage -INFO - Password entered
+2026-02-13 21:00:17,796 - LoginPage -INFO - login button clicked
+2026-02-13 21:00:18,709 - LoginPage -INFO - login link clicked
+2026-02-13 21:00:18,888 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 21:00:19,074 - LoginPage -INFO - Password entered
+2026-02-13 21:00:19,270 - LoginPage -INFO - login button clicked
+2026-02-13 21:01:19,832 - LoginPage -INFO - login link clicked
+2026-02-13 21:01:20,029 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 21:01:20,214 - LoginPage -INFO - Password entered
+2026-02-13 21:01:20,595 - LoginPage -INFO - login button clicked
+2026-02-13 21:02:21,103 - LoginPage -INFO - login link clicked
+2026-02-13 21:02:21,301 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 21:02:21,466 - LoginPage -INFO - Password entered
+2026-02-13 21:02:21,664 - LoginPage -INFO - login button clicked
+2026-02-13 22:32:14,409 - LoginPage -INFO - login link clicked
+2026-02-13 22:32:14,596 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 22:32:14,736 - LoginPage -INFO - Password entered
+2026-02-13 22:32:16,303 - LoginPage -INFO - login button clicked
+2026-02-13 22:32:17,481 - LoginPage -INFO - login link clicked
+2026-02-13 22:32:17,622 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 22:32:17,853 - LoginPage -INFO - Password entered
+2026-02-13 22:32:18,219 - LoginPage -INFO - login button clicked
+2026-02-13 22:33:18,916 - LoginPage -INFO - login link clicked
+2026-02-13 22:33:19,129 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 22:33:19,296 - LoginPage -INFO - Password entered
+2026-02-13 22:33:19,800 - LoginPage -INFO - login button clicked
+2026-02-13 22:34:21,170 - LoginPage -INFO - login link clicked
+2026-02-13 22:34:21,672 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 22:34:22,061 - LoginPage -INFO - Password entered
+2026-02-13 22:34:22,557 - LoginPage -INFO - login button clicked
+2026-02-13 22:47:36,296 - LoginPage -INFO - login link clicked
+2026-02-13 22:47:36,551 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 22:47:36,722 - LoginPage -INFO - Password entered
+2026-02-13 22:47:36,851 - LoginPage -INFO - login button clicked
+2026-02-13 22:47:38,011 - LoginPage -INFO - login link clicked
+2026-02-13 22:47:38,176 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 22:47:38,316 - LoginPage -INFO - Password entered
+2026-02-13 22:47:38,421 - LoginPage -INFO - login button clicked
+2026-02-13 22:48:39,712 - LoginPage -INFO - login link clicked
+2026-02-13 22:48:39,911 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 22:48:40,056 - LoginPage -INFO - Password entered
+2026-02-13 22:48:40,417 - LoginPage -INFO - login button clicked
+2026-02-13 22:49:43,367 - LoginPage -INFO - login link clicked
+2026-02-13 22:49:43,784 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 22:49:44,054 - LoginPage -INFO - Password entered
+2026-02-13 22:49:45,232 - LoginPage -INFO - login button clicked
+2026-02-13 23:53:00,843 - LoginPage -INFO - login link clicked
+2026-02-13 23:53:01,060 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 23:53:01,321 - LoginPage -INFO - Password entered
+2026-02-13 23:53:01,426 - LoginPage -INFO - login link clicked
+2026-02-13 23:53:01,752 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 23:53:01,896 - LoginPage -INFO - Password entered
+2026-02-13 23:53:03,163 - LoginPage -INFO - login button clicked
+2026-02-13 23:53:03,163 - LoginPage -INFO - login button clicked
+2026-02-13 23:53:04,447 - LoginPage -INFO - login link clicked
+2026-02-13 23:53:04,617 - LoginPage -INFO - login link clicked
+2026-02-13 23:53:04,766 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 23:53:04,862 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-13 23:53:04,972 - LoginPage -INFO - Password entered
+2026-02-13 23:53:05,109 - LoginPage -INFO - Password entered
+2026-02-13 23:53:05,298 - LoginPage -INFO - login button clicked
+2026-02-13 23:53:05,650 - LoginPage -INFO - login button clicked
+2026-02-13 23:54:06,308 - LoginPage -INFO - login link clicked
+2026-02-13 23:54:06,615 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 23:54:06,988 - LoginPage -INFO - Password entered
+2026-02-13 23:54:07,345 - LoginPage -INFO - login link clicked
+2026-02-13 23:54:07,694 - LoginPage -INFO - Email entered =sachinkanchan1@gmail.com
+2026-02-13 23:54:07,980 - LoginPage -INFO - login button clicked
+2026-02-13 23:54:08,265 - LoginPage -INFO - Password entered
+2026-02-13 23:54:08,684 - LoginPage -INFO - login button clicked
+2026-02-13 23:55:08,708 - LoginPage -INFO - login link clicked
+2026-02-13 23:55:08,899 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 23:55:09,125 - LoginPage -INFO - Password entered
+2026-02-13 23:55:09,553 - LoginPage -INFO - login button clicked
+2026-02-13 23:55:09,795 - LoginPage -INFO - login link clicked
+2026-02-13 23:55:09,951 - LoginPage -INFO - Email entered =invalid@gmail.com
+2026-02-13 23:55:10,089 - LoginPage -INFO - Password entered
+2026-02-13 23:55:10,392 - LoginPage -INFO - login button clicked
+2026-02-14 02:03:11,187 - LoginPage -INFO - login link clicked
+2026-02-14 02:03:11,668 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-14 02:03:12,069 - LoginPage -INFO - Password entered
+2026-02-14 02:03:21,577 - LoginPage -INFO - login button clicked
+2026-02-14 02:03:23,153 - LoginPage -INFO - login link clicked
+2026-02-14 02:03:23,332 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-14 02:03:23,733 - LoginPage -INFO - Password entered
+2026-02-14 02:03:23,905 - LoginPage -INFO - login button clicked
+2026-02-14 12:46:11,480 - LoginPage -INFO - login link clicked
+2026-02-14 12:46:11,828 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-14 12:46:11,948 - LoginPage -INFO - Password entered
+2026-02-14 12:46:14,570 - LoginPage -INFO - login button clicked
+2026-02-14 12:51:54,302 - LoginPage -INFO - login link clicked
+2026-02-14 12:51:54,453 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-14 12:51:54,572 - LoginPage -INFO - Password entered
+2026-02-14 12:51:59,233 - LoginPage -INFO - login button clicked
+2026-02-14 12:52:00,470 - LoginPage -INFO - login link clicked
+2026-02-14 12:52:00,610 - LoginPage -INFO - Email entered =sachinkanchan989@gmail.com
+2026-02-14 12:52:00,732 - LoginPage -INFO - Password entered
+2026-02-14 12:52:03,210 - LoginPage -INFO - login button clicked
